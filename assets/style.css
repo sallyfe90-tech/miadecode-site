@@ -266,3 +266,13 @@ html[data-mode=light] .about{background:#F4F7FC}
 .share-row .native{background:#2F7BFF;border-color:#2F7BFF;color:#fff}
 .share-row .native[hidden]{display:none}
 .share-ok{margin-top:10px;font-size:14px;color:#4CC9FF;min-height:1em}
+/* PDF gratuit */
+.freebie{display:flex;align-items:center;gap:22px;padding:24px;border-radius:24px;background:linear-gradient(135deg,#0B1A3A,#070C16);border:1px solid #2F7BFF66;color:#fff}
+.freebie img{width:88px;flex:none}
+.freebie .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4CC9FF}
+.freebie h2,.freebie h3{font-size:22px;margin-top:4px;color:#fff}
+.freebie p{color:#C9D6EE;margin-top:6px;font-size:15px}
+.freebie .btn-dl{display:inline-flex;margin-top:14px;padding:12px 20px;border-radius:999px;background:#2F7BFF;color:#fff;font-weight:700;text-decoration:none}
+.freebie .btn-dl:hover{background:#4C8DFF}
+.art .freebie{margin-top:40px}
+@media(max-width:600px){.freebie{flex-direction:column;text-align:center}}
