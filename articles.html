@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles MiaDecode</title>
+<meta name="description" content="Tous les articles MiaDecode : outils IA gratuits, IA locales, sites utiles, avec les liens officiels et les limites de chaque outil.">
+<link rel="canonical" href="https://miadecode.pages.dev/articles">
+<link rel="icon" href="assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/mia.svg" alt=""><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="index.html">Accueil</a>
+    <a href="articles.html" aria-current="page">Articles</a>
+    <a href="liens.html">Liens</a>
+    <a href="a-propos.html">Qui est Mia ?</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Passer en mode clair ou sombre"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <div class="head-row">
+    <h1>Articles</h1>
+  </div>
+  <div class="filters">
+    <label class="search"><span class="sr">Rechercher un article ou un outil</span><input id="q" type="search" placeholder="Rechercher un outil, ex. Notion, Gemma…" autocomplete="off"></label>
+    <div class="chips" id="chips" role="group" aria-label="Filtrer par catégorie"></div>
+  </div>
+  <div class="grid" id="list">
+    <a class="card" href="articles/alternatives-gratuites-loom-figma-otter-elevenlabs-notion.html" data-tags="Alternatives gratuites|Productivité|Voix IA|Transcription" data-kw="loom obs figma penpot otter buzz elevenlabs chatterbox notion appflowy">
+      <div class="swap-row"><span class="pill paid">Figma</span>→<span class="pill free">Penpot</span></div>
+      <h3>5 outils payants et leur alternative gratuite</h3>
+      <p>Loom, Figma, Otter.ai, ElevenLabs et Notion, remplacés par des outils gratuits ou open source.</p>
+      <span class="go">Lire l'article →</span>
+    </a>
+    <a class="card" href="articles/ia-gratuites-sur-ton-ordi.html" data-tags="IA sur ton ordi|Assistants IA" data-kw="lm studio qwen gemma carte graphique gpu local">
+      <div class="swap-row"><span class="pill info">8 à 24 Go</span><span class="pill free">Sans internet</span></div>
+      <h3>5 IA gratuites qui tournent sur ton ordi</h3>
+      <p>Quelle IA choisir selon la mémoire de ta carte graphique, et comment l'installer avec LM Studio.</p>
+      <span class="go">Lire l'article →</span>
+    </a>
+    <a class="card" href="articles/10-sites-gratuits.html" data-tags="Alternatives gratuites|Productivité|Images IA" data-kw="photopea tineye pexels ilovepdf pairdrop have i been pwned virustotal wayback excalidraw radio garden">
+      <div class="swap-row"><span class="pill free">10 sites</span><span class="pill info">Top chrono</span></div>
+      <h3>10 sites gratuits qui remplacent des outils payants</h3>
+      <p>Retoucher une image, scanner un fichier, envoyer des fichiers entre appareils… gratuitement.</p>
+      <span class="go">Lire l'article →</span>
+    </a>
+  </div>
+  <p class="empty" id="empty" hidden>Aucun article pour ce choix pour l'instant.</p>
+</div></main>
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Pied de page"><a href="articles.html">Articles</a><a href="liens.html">Liens</a><a href="a-propos.html">Qui est Mia ?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>
+{
+  const ORDER=["Assistants IA","Images IA","Vidéo IA","Voix IA","Transcription","Productivité","IA sur ton ordi","Alternatives gratuites","Bons plans"];
+  const cards=[...document.querySelectorAll("#list .card")];
+  const chips=document.getElementById("chips"), q=document.getElementById("q"), empty=document.getElementById("empty");
+  const count={};
+  cards.forEach(c=>c.dataset.tags.split("|").forEach(t=>count[t]=(count[t]||0)+1));
+  const cats=ORDER.filter(t=>count[t]).concat(Object.keys(count).filter(t=>!ORDER.includes(t)));
+  let cur="Tous";
+  const mk=(t,n)=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=n?t+" ("+n+")":t;b.dataset.cat=t;b.setAttribute("aria-pressed",t===cur);return b;};
+  chips.append(mk("Tous",cards.length),...cats.map(t=>mk(t,count[t])));
+  const norm=v=>v.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  const apply=()=>{
+    const term=norm(q.value.trim());let shown=0;
+    cards.forEach(c=>{
+      const okCat=cur==="Tous"||c.dataset.tags.split("|").includes(cur);
+      const okQ=!term||norm(c.textContent+" "+c.dataset.kw+" "+c.dataset.tags).includes(term);
+      c.hidden=!(okCat&&okQ); if(!c.hidden) shown++;
+    });
+    empty.hidden=shown>0;
+    chips.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cat===cur));
+  };
+  chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.cat;apply();});
+  q.addEventListener("input",apply);
+}
+</script>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+</body>
+</html>

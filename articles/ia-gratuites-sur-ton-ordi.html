@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA locales MiaDecode</title>
+<meta name="description" content="5 IA gratuites qui tournent sur ton ordinateur sans internet : Qwen 3.8, Gemma 4 26B, Gemma 4 12B, Qwen 3.5 et Gemma 4 E4B. Laquelle choisir selon ta carte graphique, et comment l'installer avec LM Studio.">
+<link rel="canonical" href="https://miadecode.pages.dev/articles/ia-gratuites-sur-ton-ordi">
+<meta property="og:title" content="5 IA gratuites qui tournent sur ton ordi">
+<meta property="og:description" content="Quelle IA locale choisir selon la mémoire de ta carte graphique, et comment l'installer.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Article","headline":"5 IA gratuites qui tournent sur ton ordi","inLanguage":"fr","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"MiaDecode"},"publisher":{"@type":"Organization","name":"MiaDecode"},"mainEntityOfPage":"https://miadecode.pages.dev/articles/ia-gratuites-sur-ton-ordi"},
+ {"@type":"HowTo","name":"Installer une IA gratuite sur son ordinateur","step":[
+  {"@type":"HowToStep","name":"Vérifier la mémoire de sa carte graphique","text":"Sur Windows, appuie sur Ctrl + Maj + Échap, ouvre Performance puis GPU et lis la mémoire GPU dédiée. Sur Mac, ouvre le menu Pomme puis À propos de ce Mac et lis la mémoire."},
+  {"@type":"HowToStep","name":"Installer LM Studio","text":"Télécharge LM Studio, gratuit, depuis lmstudio.ai."},
+  {"@type":"HowToStep","name":"Télécharger le modèle","text":"Dans LM Studio, cherche le nom du modèle adapté à ta mémoire et vérifie la pastille verte Full GPU Offload Possible avant de télécharger."}
+ ]},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Quelle IA locale choisir avec 8 Go de carte graphique ?","acceptedAnswer":{"@type":"Answer","text":"Qwen 3.5 9B. Sa version compressée prend environ 6,6 Go, ce qui laisse de la marge sur une carte de 8 Go."}},
+  {"@type":"Question","name":"Peut-on faire tourner une IA sans carte graphique ?","acceptedAnswer":{"@type":"Answer","text":"Oui, avec Gemma 4 E4B, mais c'est lent : il faut environ 12 Go de mémoire vive, et compter quelques mots par seconde."}},
+  {"@type":"Question","name":"LM Studio est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui, pour un usage personnel comme professionnel."}}
+ ]}
+]}
+</script>
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/mia.svg" alt=""><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="../index.html">Accueil</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../liens.html">Liens</a>
+    <a href="../a-propos.html">Qui est Mia ?</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Passer en mode clair ou sombre"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><article class="art">
+  <div class="crumbs"><a href="../index.html">Accueil</a> › <a href="../articles.html">Articles</a></div>
+  <h1>5 IA gratuites qui tournent sur ton ordi</h1>
+  <p class="meta">Publié le 28 novembre 2026 · Lecture : 4 min</p>
+
+  <div class="answer">
+    <p><strong>En bref :</strong> tout dépend de la mémoire de ta carte graphique. <strong>24 Go</strong> : Qwen 3.8 27B. <strong>16 Go</strong> : Gemma 4 26B. <strong>12 Go</strong> : Gemma 4 12B. <strong>8 Go</strong> : Qwen 3.5 9B. <strong>Sans carte graphique</strong> : Gemma 4 E4B, plus lente. On les installe toutes gratuitement avec LM Studio, et elles marchent sans internet.</p>
+  </div>
+
+  <h2>Étape 1 : trouve la mémoire de ta carte graphique</h2>
+  <ul>
+    <li><strong>Sur Windows</strong> : appuie sur Ctrl + Maj + Échap, ouvre l'onglet Performance, puis GPU. Lis la ligne « Mémoire GPU dédiée ».</li>
+    <li><strong>Sur Mac</strong> : ouvre le menu Pomme, puis « À propos de ce Mac ». Sur les Mac récents, la mémoire est partagée entre le processeur et la carte graphique : c'est ce chiffre qui compte.</li>
+  </ul>
+
+  <h2>Étape 2 : choisis ton IA</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Mémoire</th><th>IA conseillée</th><th>À savoir</th></tr></thead>
+    <tbody>
+      <tr><td class="k">24 Go et +</td><td>Qwen 3.8 · 27B</td><td>La plus puissante des cinq. Sa version compressée standard pèse près de 18 Go.</td></tr>
+      <tr><td class="k">16 Go</td><td>Gemma 4 · 26B</td><td>Rapide, car environ 4 milliards de paramètres seulement travaillent à chaque mot. Juste sur 16 Go : LM Studio déplace le surplus vers la mémoire de l'ordi, ce qui la ralentit un peu.</td></tr>
+      <tr><td class="k">12 Go</td><td>Gemma 4 · 12B</td><td>Confortable. Elle comprend le texte, l'image et le son, et ses résultats sont proches de la 26B sur plusieurs tests.</td></tr>
+      <tr><td class="k">8 Go</td><td>Qwen 3.5 · 9B</td><td>Environ 6,6 Go : c'est le choix par défaut pour les cartes de 8 Go.</td></tr>
+      <tr><td class="k">Sans GPU</td><td>Gemma 4 · E4B</td><td>Tourne sur le processeur. Il faut environ 12 Go de mémoire vive, et elle est lente (quelques mots par seconde).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Étape 3 : installe-la avec LM Studio</h2>
+  <ol>
+    <li>Télécharge LM Studio sur <a href="https://lmstudio.ai/">lmstudio.ai</a>. Il est gratuit, y compris pour le travail.</li>
+    <li>Dans l'onglet de recherche, tape le nom du modèle (par exemple « Gemma 4 12B »).</li>
+    <li>Avant de télécharger, regarde la pastille : <strong>« Full GPU Offload Possible »</strong> en vert veut dire que le modèle tient entièrement sur ta carte graphique.</li>
+    <li>Télécharge, charge le modèle, et discute avec lui, même sans connexion.</li>
+  </ol>
+
+  <h2>Ce qu'en disent les utilisateurs de LM Studio</h2>
+  <div class="avis">
+    
+    <div class="avis-grid">
+      <div class="pro"><p class="t">Les points forts</p><ul><li>Interface simple : pas besoin de taper de commandes.</li><li>Le catalogue de modèles indique s'ils sont compatibles avec ton ordi.</li><li>Gratuit pour les modèles qui tournent sur ta machine.</li></ul></div>
+      <div class="con"><p class="t">Les points faibles</p><ul><li>Le logiciel n'est pas open source.</li><li>Les termes comme « quantification » (Q4, Q8) demandent un temps d'adaptation.</li><li>Les gros modèles demandent beaucoup de mémoire.</li></ul></div>
+    </div>
+    <p class="avis-links"><a href="https://www.producthunt.com/products/lm-studio-2/reviews" target="_blank" rel="noopener nofollow">Avis sur Product Hunt ↗</a><a href="https://www.reddit.com/search/?q=LM+Studio+local+LLM" target="_blank" rel="noopener nofollow">Discussions sur Reddit ↗</a></p>
+  </div>
+
+  <h2>Les limites à connaître</h2>
+  <ul>
+    <li>Sur PC, LM Studio exige un processeur compatible AVX2 : les très vieux PC ne marchent pas.</li>
+    <li>LM Studio recommande 16 Go de mémoire vive. Avec 8 Go, seuls de très petits modèles tournent.</li>
+    <li>Chaque modèle pèse plusieurs gigas sur le disque (de 5 à 18 Go pour ces cinq-là).</li>
+    <li>Une IA locale est moins puissante que les grands assistants en ligne, mais elle est gratuite et tes données restent chez toi.</li>
+  </ul>
+
+  <section class="faq">
+    <h2>Questions fréquentes</h2>
+    <h3>Quelle IA locale choisir avec 8 Go de carte graphique ?</h3>
+    <p>Qwen 3.5 9B. Sa version compressée prend environ 6,6 Go, ce qui laisse de la marge.</p>
+    <h3>Peut-on faire tourner une IA sans carte graphique ?</h3>
+    <p>Oui, avec Gemma 4 E4B, mais c'est lent. Prévois environ 12 Go de mémoire vive.</p>
+    <h3>Faut-il internet pour l'utiliser ?</h3>
+    <p>Seulement pour télécharger LM Studio et le modèle. Ensuite, tout fonctionne hors ligne.</p>
+  </section>
+</article></main>
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Pied de page"><a href="../articles.html">Articles</a><a href="../liens.html">Liens</a><a href="../a-propos.html">Qui est Mia ?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+</body>
+</html>
