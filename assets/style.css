@@ -276,3 +276,9 @@ html[data-mode=light] .about{background:#F4F7FC}
 .freebie .btn-dl:hover{background:#4C8DFF}
 .art .freebie{margin-top:40px}
 @media(max-width:600px){.freebie{flex-direction:column;text-align:center}}
+/* Encadré « Tu viens de la vidéo » */
+.from-video{display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 18px;border-radius:16px;background:linear-gradient(90deg,#2F7BFF22,#4CC9FF18);border:1.5px dashed #4CC9FF}
+.from-video .ic{font-size:30px;line-height:1}
+.from-video p{margin:0;font-size:16px}
+.from-video b{color:var(--sky)}
+html[data-mode=light] .from-video{background:#EEF6FF}
