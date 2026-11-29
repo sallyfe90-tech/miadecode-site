@@ -257,3 +257,12 @@ html[data-mode=light] .about{background:#F4F7FC}
 .top .nav a{white-space:nowrap}
 .top .mode-btn{grid-column:2;grid-row:1}
 }
+/* Partage */
+.share{margin-top:40px;padding:22px;border:1px solid var(--line,#1E3A66);border-radius:20px;background:var(--card,#070C16)}
+.share h2{font-size:20px;margin:0 0 14px}
+.share-row{display:flex;flex-wrap:wrap;gap:10px}
+.share-row a,.share-row button{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid #2F7BFF55;background:#2F7BFF14;color:inherit;font:600 14px/1 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.share-row a:hover,.share-row button:hover{background:#2F7BFF33}
+.share-row .native{background:#2F7BFF;border-color:#2F7BFF;color:#fff}
+.share-row .native[hidden]{display:none}
+.share-ok{margin-top:10px;font-size:14px;color:#4CC9FF;min-height:1em}
