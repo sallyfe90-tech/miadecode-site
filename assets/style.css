@@ -282,3 +282,11 @@ html[data-mode=light] .about{background:#F4F7FC}
 .from-video p{margin:0;font-size:16px}
 .from-video b{color:var(--sky)}
 html[data-mode=light] .from-video{background:#EEF6FF}
+
+/* code blocks and checklist in articles */
+.art pre{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;overflow-x:auto;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:pre}
+.art code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.art :not(pre)>code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.art ul.checklist{list-style:none;padding-left:0}
+.art ul.checklist li{position:relative;padding-left:32px}
+.art ul.checklist li::before{content:"";position:absolute;left:0;top:.25em;width:18px;height:18px;border:2px solid var(--sky);border-radius:5px}

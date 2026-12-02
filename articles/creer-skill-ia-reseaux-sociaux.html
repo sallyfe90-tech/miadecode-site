@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créer un skill IA pour tes réseaux sociaux : le guide simple | MiaDecode</title>
+<meta name="description" content="Apprends à créer un skill IA pour tes posts Instagram et TikTok : 7 règles simples, un exemple à copier et une checklist.">
+<link rel="canonical" href="https://miadecode.pages.dev/articles/creer-skill-ia-reseaux-sociaux">
+<meta property="og:title" content="Créer un skill IA pour tes réseaux sociaux">
+<meta property="og:description" content="7 règles simples pour que ton IA écrive tes posts Instagram et TikTok à ta façon, expliquées par Mia.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Comment créer de très bons skills pour ton IA", "inLanguage": "fr", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "MiaDecode"}, "publisher": {"@type": "Organization", "name": "MiaDecode"}, "mainEntityOfPage": "https://miadecode.pages.dev/articles/creer-skill-ia-reseaux-sociaux"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il savoir coder pour créer un skill ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. C'est juste du texte. Tu peux même demander à l'IA de l'écrire avec toi."}}, {"@type": "Question", "name": "Combien de skills je peux avoir ?", "acceptedAnswer": {"@type": "Answer", "text": "Plein. L'IA lit d'abord seulement la petite description de chacun, puis ouvre celui dont elle a besoin."}}, {"@type": "Question", "name": "Pourquoi mon skill ne marche pas ?", "acceptedAnswer": {"@type": "Answer", "text": "Le plus souvent, c'est la description. Ajoute les mots exacts que tu écris dans tes demandes, comme « TikTok » ou « légende »."}}, {"@type": "Question", "name": "Est-ce que « sois un expert » suffit ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ce qui aide l'IA, ce sont tes vraies règles et tes exemples."}}, {"@type": "Question", "name": "Je peux utiliser les skills des autres ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, mais lis-les avant. Si tu ne comprends pas ce qu'un skill fait, ne l'installe pas."}}]}]}
+</script>
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/mia.svg" alt=""><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="../index.html">Accueil</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../liens.html">Liens</a>
+    <a href="../a-propos.html">Qui est Mia ?</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Passer en mode clair ou sombre"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><article class="art">
+  <div class="crumbs"><a href="../index.html">Accueil</a> › <a href="../articles.html">Articles</a></div>
+  <h1>Comment créer de très bons skills pour ton IA</h1>
+  <p class="meta">Publié le 1er décembre 2026 · Lecture : 5 min</p>
+
+  <div class="answer">
+    <p><strong>En bref :</strong> un skill, c'est une fiche de consignes que tu donnes une seule fois à ton IA. Ensuite, elle la relit toute seule chaque fois qu'elle en a besoin.</p>
+  </div>
+
+  <p>Salut, c'est Mia ! Tu fais des vidéos TikTok, des posts Instagram ou des Shorts YouTube ? Alors tu connais le problème : chaque fois, tu dois tout réexpliquer à l'IA. « Écris comme moi. » « Mets des emojis. » « Pas plus de 3 hashtags. » C'est long et c'est répétitif.</p>
+  <p>Avec un skill, tu l'expliques une fois et c'est réglé. Je te montre comment faire, étape par étape.</p>
+
+  <h2>C'est quoi un skill ?</h2>
+  <p>Imagine que tu engages un assistant pour gérer ton compte TikTok. Le premier jour, tu lui donnes une feuille avec tes règles : ton style, tes couleurs, ce que tu ne dis jamais. Il garde la feuille et la relit avant chaque vidéo.</p>
+  <p>Un skill, c'est exactement cette feuille, mais pour ton IA. C'est un fichier texte qui s'appelle <code>SKILL.md</code>.</p>
+  <p>Et c'est malin : au début, l'IA lit seulement le <strong>nom</strong> et une <strong>petite description</strong> de chaque skill. Elle ouvre la fiche complète seulement quand elle en a besoin. Tu peux donc en avoir plein sans la ralentir.</p>
+  <p>Des idées de skills pour les réseaux sociaux :</p>
+  <ul>
+    <li>Écrire tes descriptions Instagram avec ton style</li>
+    <li>Trouver des idées de vidéos TikTok</li>
+    <li>Écrire le script d'un Short YouTube de 30 secondes</li>
+    <li>Choisir tes hashtags</li>
+  </ul>
+
+  <h2>À quoi ressemble un skill</h2>
+  <p>Un skill a deux parties :</p>
+  <ol>
+    <li><strong>L'étiquette</strong> en haut : le nom et la description. C'est ce que l'IA lit en premier.</li>
+    <li><strong>Les consignes</strong> en dessous : tes règles, écrites simplement.</li>
+  </ol>
+<pre><code>---
+name: legendes-instagram
+description: Écrit des légendes Instagram avec mon style. À utiliser quand je demande une légende, une description ou un texte pour un post Instagram.
+---
+
+# Légendes Instagram
+
+## Mon style
+...
+
+## Mes règles
+...</code></pre>
+  <p>Quelques règles à respecter :</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Partie</th><th>La règle</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Nom</td><td>Lettres minuscules, chiffres et tirets seulement, 64 caractères max</td></tr>
+      <tr><td class="k">Description</td><td>Dit ce que fait le skill ET quand l'utiliser, 1 024 caractères max</td></tr>
+      <tr><td class="k">Consignes</td><td>Moins de 500 lignes. Plus court, c'est encore mieux</td></tr>
+    </tbody>
+  </table></div>
+  <p>Ces règles viennent du <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices" target="_blank" rel="noopener">guide officiel d'Anthropic</a>, l'entreprise qui fait Claude.</p>
+
+  <h2>Les 7 règles d'un super skill</h2>
+  <ol>
+    <li><strong>Soigne la description.</strong> C'est elle qui dit à l'IA quand ouvrir ton skill. Mets les mots que tu tapes vraiment : « légende », « post », « Insta ».</li>
+    <li><strong>Donne des règles claires.</strong> « Sois un expert des réseaux sociaux » ne sert presque à rien. « Maximum 3 hashtags, toujours à la fin », ça, l'IA peut le faire.</li>
+    <li><strong>Fais court.</strong> L'IA sait déjà ce qu'est TikTok. Ne lui explique que ce qui est propre à toi.</li>
+    <li><strong>Montre un exemple.</strong> Colle une de tes meilleures légendes. L'IA comprend ton style plus vite avec un exemple qu'avec une longue explication.</li>
+    <li><strong>Un skill = une tâche.</strong> Un skill pour les légendes, un autre pour les scripts de vidéos. Pas un seul skill géant qui fait tout.</li>
+    <li><strong>Numérote les étapes.</strong> 1, 2, 3… et une dernière étape pour vérifier le résultat.</li>
+    <li><strong>Teste-le.</strong> Demande trois vraies légendes. Si quelque chose cloche, corrige seulement ce point.</li>
+  </ol>
+  <div class="note"><strong>Astuce :</strong> plus une tâche est créative, plus tu peux laisser l'IA libre. Pour trouver des idées, donne juste une direction. Pour publier ou supprimer, donne des étapes très précises.</div>
+
+  <h2>Exemple : un skill raté et un skill réussi</h2>
+  <p><strong>Le skill raté</strong> : l'IA doit tout deviner.</p>
+<pre><code>---
+name: posts
+description: Aide pour les posts.
+---
+Tu es un expert des réseaux sociaux. Écris de bons posts.</code></pre>
+  <p><strong>Le skill réussi</strong> : l'IA sait exactement quoi faire.</p>
+<pre><code>---
+name: legendes-instagram
+description: Écrit des légendes Instagram avec mon style. À utiliser quand je demande une légende, une description ou un texte pour un post Insta.
+---
+
+# Légendes Instagram
+
+## Mon style
+- Je tutoie, phrases courtes, ton drôle
+- 2 emojis maximum
+
+## Étapes
+1. Première ligne qui donne envie de lire la suite
+2. 2 ou 3 phrases maximum
+3. Une question à la fin pour faire réagir
+4. 3 hashtags maximum, à la toute fin
+
+## Exemple
+Photo : mon chat sur mon clavier
+Légende : Mon nouveau collègue ne fait rien, mais il est très motivé 😹 Et toi, qui te dérange quand tu travailles ? #chat #teletravail #vraievie
+
+## Avant de rendre
+- [ ] Pas plus de 3 hashtags
+- [ ] Il y a une question à la fin</code></pre>
+  <p>Tu vois la différence ? Le deuxième a de vraies règles, un exemple et une petite vérification à la fin.</p>
+
+  <h2>Les erreurs à éviter</h2>
+  <ul>
+    <li><strong>Une description floue</strong> comme « Aide pour les posts » : l'IA ne saura jamais quand utiliser ton skill.</li>
+    <li><strong>Trop de choix</strong> : ne lui donne pas 5 styles différents. Donne-lui ton style, celui que tu veux par défaut.</li>
+    <li><strong>Changer de mots</strong> : si tu dis « légende », ne dis pas « caption » plus loin, puis « texte ». Garde le même mot partout.</li>
+    <li><strong>Laisser des vieilles règles</strong> : si tu changes de style, modifie le skill. N'ajoute pas des exceptions par-dessus.</li>
+    <li><strong>Installer le skill d'un inconnu sans le lire</strong> : un skill dit à ton IA quoi faire. Lis-le toujours avant de l'ajouter, comme tu lirais une appli avant de lui donner accès à ton compte.</li>
+  </ul>
+
+  <h2>Ta checklist</h2>
+  <ul class="checklist">
+    <li>Ma description dit ce que fait le skill et quand l'utiliser</li>
+    <li>J'ai mis les mots que je tape vraiment (Insta, TikTok, légende…)</li>
+    <li>J'ai écrit des règles claires, pas juste « sois un expert »</li>
+    <li>J'ai collé au moins un exemple de mon style</li>
+    <li>Mes étapes sont numérotées, avec une vérification à la fin</li>
+    <li>Je l'ai testé sur 3 vrais posts</li>
+  </ul>
+
+  <section class="faq">
+    <h2>Questions fréquentes</h2>
+    <h3>Faut-il savoir coder pour créer un skill ?</h3>
+    <p>Non ! C'est juste du texte. Tu peux même demander à l'IA de l'écrire avec toi.</p>
+    <h3>Combien de skills je peux avoir ?</h3>
+    <p>Plein. L'IA lit d'abord seulement la petite description de chacun, puis ouvre celui dont elle a besoin.</p>
+    <h3>Pourquoi mon skill ne marche pas ?</h3>
+    <p>Le plus souvent, c'est la description. Ajoute les mots exacts que tu écris dans tes demandes, comme « TikTok » ou « légende ».</p>
+    <h3>Est-ce que « sois un expert » suffit ?</h3>
+    <p>Non. Ce qui aide l'IA, ce sont tes vraies règles et tes exemples.</p>
+    <h3>Je peux utiliser les skills des autres ?</h3>
+    <p>Oui, mais lis-les avant. Si tu ne comprends pas ce qu'un skill fait, ne l'installe pas.</p>
+  </section>
+  <div class="freebie">
+  <img src="../assets/mia.svg" alt="">
+  <div><p class="k">Guide gratuit · PDF</p><h3>Le Top 25 des IA gratuites</h3>
+  <p>Assistants, images, vidéo, musique, voix, transcription : les 25 meilleurs outils d'IA à utiliser sans payer, avec ce qui est vraiment gratuit.</p>
+  <a class="btn-dl" href="../ressources/top-25-ia-gratuites.pdf" download>Télécharger le PDF gratuit</a></div>
+</div>
+
+  <section class="share" aria-label="Partager l'article">
+    <h2>Partage cet article</h2>
+    <div class="share-row">
+      <button type="button" class="native" hidden>Partager</button>
+      <a data-net="wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-net="fb" target="_blank" rel="noopener">Facebook</a>
+      <a data-net="x" target="_blank" rel="noopener">X</a>
+      <a data-net="li" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-net="mail">E-mail</a>
+      <button type="button" class="copy">Copier le lien</button>
+    </div>
+    <p class="share-ok" aria-live="polite"></p>
+  </section>
+</article></main>
+
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Pied de page"><a href="../articles.html">Articles</a><a href="../liens.html">Liens</a><a href="../a-propos.html">Qui est Mia ?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+<script src="../assets/share.js"></script>
+</body>
+</html>
