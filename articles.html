@@ -21,13 +21,15 @@
 <link rel="icon" href="assets/mia.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="assets/style.css">
 <script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/mia.svg" alt=""><span>Mia<b>Decode</b></span></a>
+  <a class="brand" href="index.html"><img src="assets/mia.svg" alt="" width="600" height="660"><span>Mia<b>Decode</b></span></a>
   <nav class="nav" aria-label="Menu principal">
     <a href="index.html">Accueil</a>
     <a href="articles.html" aria-current="page">Articles</a>

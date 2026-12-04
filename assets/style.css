@@ -12,7 +12,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--sky)}
 a:hover{color:#fff}
 a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:6px}
@@ -272,8 +272,8 @@ html[data-mode=light] .about{background:#F4F7FC}
 .freebie .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4CC9FF}
 .freebie h2,.freebie h3{font-size:22px;margin-top:4px;color:#fff}
 .freebie p{color:#C9D6EE;margin-top:6px;font-size:15px}
-.freebie .btn-dl{display:inline-flex;margin-top:14px;padding:12px 20px;border-radius:999px;background:#2F7BFF;color:#fff;font-weight:700;text-decoration:none}
-.freebie .btn-dl:hover{background:#4C8DFF}
+.freebie .btn-dl{display:inline-flex;margin-top:14px;padding:12px 20px;border-radius:999px;background:#1F5FE0;color:#fff;font-weight:700;text-decoration:none}
+.freebie .btn-dl:hover{background:#2B6AF0}
 .art .freebie{margin-top:40px}
 @media(max-width:600px){.freebie{flex-direction:column;text-align:center}}
 /* Encadré « Tu viens de la vidéo » */

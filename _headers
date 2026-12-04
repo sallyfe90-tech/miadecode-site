@@ -1,0 +1,14 @@
+/assets/videos/*
+  Cache-Control: public, max-age=2592000
+
+/assets/og/*
+  Cache-Control: public, max-age=86400
+
+/assets/leo.webp
+  Cache-Control: public, max-age=2592000
+
+/assets/mia.svg
+  Cache-Control: public, max-age=604800
+
+/ressources/*
+  Cache-Control: public, max-age=604800
