@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mettre ta vidéo ou ta photo dans un écran de téléphone MiaDecode</title>
+<meta name="description" content="Comment afficher une vidéo ou une photo dans l'écran d'un téléphone réaliste, directement dans ton navigateur, sans rien installer : l'effet Téléphone expliqué étape par étape.">
+<link rel="canonical" href="https://miadecode.pages.dev/articles/video-dans-un-telephone">
+<meta property="og:title" content="Mettre ta vidéo ou ta photo dans un écran de téléphone">
+<meta property="og:description" content="L'effet de la vidéo des poissons et de la tortue, expliqué par Mia : en quelques minutes, dans ton navigateur.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://miadecode.pages.dev/articles/video-dans-un-telephone">
+<meta property="og:site_name" content="MiaDecode">
+<meta property="og:image" content="https://miadecode.pages.dev/assets/og/video-dans-un-telephone.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mia, la robote de MiaDecode">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://miadecode.pages.dev/assets/og/video-dans-un-telephone.jpg">
+<link rel="icon" href="../assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Article","headline":"Mettre ta vidéo ou ta photo dans un écran de téléphone","inLanguage":"fr","datePublished":"2026-12-05","dateModified":"2026-12-05","author":{"@type":"Organization","name":"MiaDecode"},"publisher":{"@type":"Organization","name":"MiaDecode"},"mainEntityOfPage":"https://miadecode.pages.dev/articles/video-dans-un-telephone"},
+ {"@type":"HowTo","name":"Afficher une vidéo ou une photo dans un écran de téléphone","inLanguage":"fr","tool":{"@type":"HowToTool","name":"Effet Téléphone de Sallyfai","url":"https://sallyfai.com/effets-video/effet-telephone/"},"step":[
+  {"@type":"HowToStep","position":1,"name":"Ouvre l'effet Téléphone","text":"Va sur sallyfai.com, dans Effets vidéo, puis Téléphone."},
+  {"@type":"HowToStep","position":2,"name":"Ajoute ce qui va dans l'écran","text":"Dans « Médias à ajouter par-dessus », choisis la vidéo ou la photo à afficher dans le téléphone."},
+  {"@type":"HowToStep","position":3,"name":"Ajoute-toi à côté (facultatif)","text":"Mets ta propre vidéo comme vidéo principale pour apparaître à côté du téléphone."},
+  {"@type":"HowToStep","position":4,"name":"Place le téléphone","text":"Choisis la position et la taille, ou glisse le téléphone directement sur l'aperçu."},
+  {"@type":"HowToStep","position":5,"name":"Exporte","text":"Exporte ta vidéo en MP4, en 720p ou en 1080p, au format vertical 9:16."}
+ ]},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Faut-il installer une application ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tout se fait dans ton navigateur, sur ordinateur comme sur téléphone. Chrome donne les meilleurs résultats."}},
+  {"@type":"Question","name":"Est-ce que ça marche avec une photo ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Tu peux mettre une vidéo ou une photo dans l'écran du téléphone, par exemple une capture d'écran d'une application."}},
+  {"@type":"Question","name":"Dans quel format la vidéo est-elle exportée ?","acceptedAnswer":{"@type":"Answer","text":"En MP4 vertical 1080 × 1920 (ou 720p pour aller plus vite), prêt pour TikTok, Instagram Reels et YouTube Shorts."}}
+ ]}
+]}
+</script>
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/mia.svg" alt="" width="600" height="660"><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="../index.html">Accueil</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../liens.html">Liens</a>
+    <a href="../a-propos.html">Qui est Mia ?</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Passer en mode clair ou sombre"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><article class="art">
+  <div class="crumbs"><a href="../index.html">Accueil</a> › <a href="../articles.html">Articles</a></div>
+  <h1>Mettre ta vidéo ou ta photo dans un écran de téléphone</h1>
+  <p class="meta">Publié le 5 décembre 2026 · Lecture : 3 min</p>
+
+  <div class="answer">
+    <p><strong>En bref :</strong> tu as vu les poissons et la tortue nager dans un téléphone dans ma vidéo ? C'est l'<strong>effet Téléphone</strong> du studio <strong>Sallyfai</strong>. Tu choisis ta vidéo ou ta photo, elle s'affiche dans l'écran d'un smartphone réaliste, et tu exportes en vertical pour TikTok, Reels ou Shorts. Tout se fait dans ton navigateur, sans rien installer.</p>
+  </div>
+
+  <div class="btns">
+    <a class="btn main" href="https://sallyfai.com/effets-video/effet-telephone/?utm_source=miadecode&amp;utm_medium=article&amp;utm_campaign=effet-telephone">Essayer l'effet Téléphone →</a>
+  </div>
+
+  <h2>À quoi ça sert ?</h2>
+  <p>Mettre une image dans un téléphone, ça attire l'œil tout de suite : on a l'impression de regarder l'écran de quelqu'un. C'est parfait pour :</p>
+  <ul>
+    <li><strong>Montrer une application ou un site</strong> : tu enregistres ton écran, et il apparaît dans un vrai téléphone.</li>
+    <li><strong>Présenter un produit ou un service</strong>, avec toi à côté pour l'expliquer.</li>
+    <li><strong>Faire un tutoriel</strong> : tes abonnés voient exactement où toucher.</li>
+    <li><strong>Mettre en valeur une belle vidéo</strong>, comme mes poissons et ma tortue.</li>
+  </ul>
+
+  <h2>Comment faire, étape par étape</h2>
+  <ol>
+    <li><strong>Ouvre l'effet Téléphone</strong> sur <a href="https://sallyfai.com/effets-video/effet-telephone/?utm_source=miadecode&amp;utm_medium=article&amp;utm_campaign=effet-telephone">sallyfai.com</a>.</li>
+    <li><strong>Ajoute ce qui va dans l'écran</strong> : dans « Médias à ajouter par-dessus », choisis ta vidéo ou ta photo.</li>
+    <li><strong>Ajoute-toi à côté (facultatif)</strong> : mets ta propre vidéo comme vidéo principale, et tu apparais à côté du téléphone, comme si tu le présentais à la caméra.</li>
+    <li><strong>Place le téléphone</strong> : à gauche, au centre ou à droite. Tu peux aussi le glisser et le pincer directement sur l'aperçu.</li>
+    <li><strong>Exporte</strong> en MP4 : 720p pour aller vite, 1080p pour la meilleure qualité.</li>
+  </ol>
+
+  <h2>Les astuces de Mia</h2>
+  <ul>
+    <li><strong>Filme ou enregistre ton écran à la verticale (9:16)</strong> : ta vidéo remplit parfaitement l'écran du téléphone.</li>
+    <li><strong>Tourne sur fond vert ou utilise le détourage automatique</strong> : tu apparais proprement à côté du téléphone, sans ton décor.</li>
+    <li><strong>Ajoute un mouvement de caméra</strong> (zoom punch, secousse, flash) au moment clé pour garder l'attention.</li>
+    <li><strong>Active les sous-titres automatiques</strong> : la plupart des gens regardent sans le son.</li>
+    <li><strong>Utilise Chrome</strong> et garde la page ouverte pendant l'export.</li>
+  </ul>
+
+  <section class="faq">
+    <h2>Questions fréquentes</h2>
+    <h3>Faut-il installer une application ?</h3>
+    <p>Non. Tout se fait dans ton navigateur, sur ordinateur comme sur téléphone. Chrome donne les meilleurs résultats.</p>
+    <h3>Est-ce que ça marche avec une photo ?</h3>
+    <p>Oui. Tu peux mettre une vidéo ou une photo dans l'écran du téléphone, par exemple une capture d'écran de ton application.</p>
+    <h3>Dans quel format la vidéo est-elle exportée ?</h3>
+    <p>En MP4 vertical 1080 × 1920 (ou 720p pour aller plus vite), prêt pour TikTok, Instagram Reels et YouTube Shorts.</p>
+    <h3>Il y a d'autres effets ?</h3>
+    <p>Oui : orbite 3D, bulle vidéo, écran partagé et écran de fond. Tu les trouves tous dans les <a href="https://sallyfai.com/effets-video/?utm_source=miadecode&amp;utm_medium=article&amp;utm_campaign=effet-telephone">effets vidéo de Sallyfai</a>.</p>
+  </section>
+
+  <div class="btns">
+    <a class="btn main" href="https://sallyfai.com/effets-video/effet-telephone/?utm_source=miadecode&amp;utm_medium=article&amp;utm_campaign=effet-telephone">Mettre ma vidéo dans un téléphone →</a>
+  </div>
+
+  <div class="freebie">
+  <img src="../assets/mia.svg" alt="" width="600" height="660">
+  <div><p class="k">Guide gratuit · PDF</p><h3>Le Top 25 des IA gratuites</h3>
+  <p>Assistants, images, vidéo, musique, voix, transcription : les 25 meilleurs outils d'IA à utiliser sans payer, avec ce qui est vraiment gratuit.</p>
+  <a class="btn-dl" href="../ressources/top-25-ia-gratuites.pdf" download>Télécharger le PDF gratuit</a></div>
+</div>
+
+  <section class="share" aria-label="Partager l'article">
+    <h2>Partage cet article</h2>
+    <div class="share-row">
+      <button type="button" class="native" hidden>Partager</button>
+      <a data-net="wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-net="fb" target="_blank" rel="noopener">Facebook</a>
+      <a data-net="x" target="_blank" rel="noopener">X</a>
+      <a data-net="li" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-net="mail">E-mail</a>
+      <button type="button" class="copy">Copier le lien</button>
+    </div>
+    <p class="share-ok" aria-live="polite"></p>
+  </section>
+</article></main>
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Pied de page"><a href="../articles.html">Articles</a><a href="../liens.html">Liens</a><a href="../a-propos.html">Qui est Mia ?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+<script src="../assets/share.js"></script>
+</body>
+</html>
