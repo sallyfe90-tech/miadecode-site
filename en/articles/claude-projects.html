@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Projects explained | MiaDecode</title>
+<meta name="description" content="Claude Projects explained in detail: creating a project, adding documents and instructions, memory, RAG mode, sharing and the new beta version. Free for up to 5 projects.">
+<link rel="canonical" href="https://miadecode.pages.dev/en/articles/claude-projects">
+<link rel="alternate" hreflang="fr" href="https://miadecode.pages.dev/articles/projets-claude">
+<link rel="alternate" hreflang="en" href="https://miadecode.pages.dev/en/articles/claude-projects">
+<link rel="alternate" hreflang="x-default" href="https://miadecode.pages.dev/articles/projets-claude">
+<meta property="og:title" content="Claude Projects explained">
+<meta property="og:description" content="Documents, instructions, memory, RAG, sharing and the new beta version: everything about Claude Projects, explained by Mia.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://miadecode.pages.dev/en/articles/claude-projects">
+<meta property="og:site_name" content="MiaDecode">
+<meta property="og:image" content="https://miadecode.pages.dev/assets/og/en/claude-projects.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mia, the MiaDecode robot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://miadecode.pages.dev/assets/og/en/claude-projects.jpg">
+<link rel="icon" href="../../assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Claude Projects: how to use them well", "inLanguage": "en", "datePublished": "2026-12-03", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "MiaDecode"}, "publisher": {"@type": "Organization", "name": "MiaDecode"}, "mainEntityOfPage": "https://miadecode.pages.dev/en/articles/claude-projects"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Claude Projects free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everyone has access, including with a free account, which can create up to 5 projects. RAG mode, which lets you add many more documents, is for paid plans."}}, {"@type": "Question", "name": "Does Claude read my project's name and description?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are only there to help you find your way. To guide Claude, use the project instructions."}}, {"@type": "Question", "name": "Do conversations in the same project talk to each other?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Information is shared across all conversations only if it is in the project knowledge. Project memory can also keep some details if it is turned on."}}, {"@type": "Question", "name": "Can I share a project with a friend?", "acceptedAnswer": {"@type": "Answer", "text": "Sharing only exists on Team and Enterprise plans, between members of the same organization. It is not available for projects in the new beta version."}}]}]}
+</script>
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../../assets/mia.svg" alt="" width="600" height="660"><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Main menu">
+    <a href="../index.html">Home</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../links.html">Links</a>
+    <a href="../about.html">Who is Mia?</a>
+    <a href="../../articles/projets-claude.html" hreflang="fr" lang="fr">FR</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Switch between light and dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><article class="art">
+  <div class="crumbs"><a href="../index.html">Home</a> › <a href="../articles.html">Articles</a></div>
+  <h1>Claude Projects: how to use them well</h1>
+  <p class="meta">Published on December 3, 2026 · Reading time: 7 min</p>
+
+  <div class="answer">
+    <p><strong>In short:</strong> a Project, in Claude, is a workspace kept apart from everything else. It has its own conversations, its own documents, its own instructions and its own memory. You no longer have to explain the context again in every new conversation: Claude already knows it. It's available to everyone, even with a free account (up to 5 projects).</p>
+  </div>
+
+  <h2>What is a Claude Project?</h2>
+  <p>Picture a folder on your desk. Inside, you keep everything about a single topic: your resume, your online store, your classes, your YouTube channel… A Claude Project is exactly that, but with an AI that has read everything in the folder before answering you.</p>
+  <p>Each project contains four things:</p>
+  <ul>
+    <li><strong>Conversations</strong>: all the ones you start inside the project.</li>
+    <li><strong>Knowledge</strong>: the documents, text or code files you add to it.</li>
+    <li><strong>Instructions</strong>: how Claude should behave in this project.</li>
+    <li><strong>Memory</strong>: what Claude remembers over your exchanges in this project.</li>
+  </ul>
+
+  <h2>Who can use Projects?</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Plan</th><th>What you get</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Free</td><td>Up to 5 projects, with documents, instructions and memory.</td></tr>
+      <tr><td class="k">Pro, Max, Ultra</td><td>No 5-project limit, plus RAG mode to add many more documents.</td></tr>
+      <tr><td class="k">Team, Enterprise</td><td>All of that, plus sharing projects with colleagues in your organization.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Create your first project, step by step</h2>
+  <ol>
+    <li>Go to <strong>claude.ai/projects</strong>, or open the left menu and click <strong>Projects</strong>.</li>
+    <li>Click <strong>+ New project</strong>, at the top right.</li>
+    <li>Give it a name and a description.</li>
+    <li>On a Team or Enterprise plan, choose whether it stays private or is visible to your organization.</li>
+  </ol>
+  <div class="note">⚠️ Classic trap: Claude <strong>does not read</strong> the project's name or description. They are only there for you, to find your way. Everything Claude needs to know goes in the knowledge or the instructions.</div>
+
+  <h2>Project knowledge: your reference folder</h2>
+  <p>On the project page, on the right, you'll find the knowledge area. Click the <strong>+</strong> to add documents, text files or code snippets. Claude uses them in <strong>every</strong> conversation in the project.</p>
+  <p>This is the most important thing to understand: conversations in a project don't read each other. If you explain something in one conversation, the next one won't necessarily know it. Information you want to make permanent must be added to the knowledge.</p>
+  <div class="note">
+    <strong>Examples of things to put there:</strong>
+    <ul>
+      <li>Your resume and a few job offers you're interested in.</li>
+      <li>Your brand style guide (tone, colors, words to avoid).</li>
+      <li>Your class notes or your thesis outline.</li>
+      <li>Your product sheets and your customer FAQ.</li>
+    </ul>
+  </div>
+
+  <h2>Project instructions: the user manual for Claude</h2>
+  <p>Click <strong>Set project instructions</strong>, write how Claude should answer, then save. These instructions apply to every conversation in the project.</p>
+  <p>For example, you can ask it to use a more formal tone, or to answer like a specialist in a specific field would.</p>
+  <div class="note">
+    <strong>Example of instructions for a "Social media" project:</strong>
+    <p>"You help me write posts for Instagram and TikTok. Tone: simple, direct, with light humor. Short sentences. Always end with a question to get reactions. Suggest 3 versions every time."</p>
+  </div>
+
+  <h2>RAG mode: when you have lots of documents</h2>
+  <p>Before, a project could only hold a limited amount of documents: as much as Claude could read in one go (its "context window"). Once the limit was reached, you couldn't add more.</p>
+  <p>With a paid plan, Claude switches to <strong>RAG mode</strong> on its own when your knowledge gets close to that limit. Instead of reading everything every time, it searches only for the passages that are useful for your question. Result: your project can hold up to <strong>10 times more</strong> content, without losing quality. You'll then see Claude use a search tool in the project knowledge.</p>
+  <p>You don't need to turn anything on: it happens automatically. And if you remove documents, the project can go back to working normally.</p>
+  <div class="note">💡 To help RAG find the right passages, give your files <strong>clear names</strong> ("Prices-2026.pdf" rather than "doc3.pdf") and keep documents that belong together in the same project.</div>
+
+  <h2>Project memory</h2>
+  <p>Memory is on by default on the Free, Pro, Max and Ultra plans. On Team and Enterprise, the admin decides.</p>
+  <ul>
+    <li><strong>Each project has its own memory.</strong> In a project, Claude uses that project's memory and your general memory, but never the memory of your other projects.</li>
+    <li><strong>To fully isolate a project</strong>, turn off "Use account memory" in the Memory section of the project page. Handy for a personal topic or a confidential client.</li>
+    <li><strong>For a single conversation without memory</strong>, turn off "Memory" in the <strong>+</strong> menu before sending your first message.</li>
+  </ul>
+
+  <h2>Organize your projects</h2>
+  <h3>Move a conversation into a project</h3>
+  <p>Click the small arrow next to a conversation's name, choose <strong>Add to project</strong>, then select the project. The same menu lets you remove it or move it to another project. Useful if you started a chat in the wrong place.</p>
+  <h3>Pin</h3>
+  <p>From the Projects page (the three dots, then <strong>Pin</strong>) or from the pin icon at the top right of the project. Your favorite projects stay at the top of the list.</p>
+  <h3>Archive</h3>
+  <p>Finished with a project? Archive it with the three dots. It moves to the bottom of the list, in the archive tab, with its conversations and documents intact. Good to know: to delete an archived project, you first have to unarchive it.</p>
+  <h3>Delete</h3>
+  <p>Three dots, <strong>Delete</strong>, then confirm. Careful, it's permanent.</p>
+
+  <h2>Share a project (Team and Enterprise)</h2>
+  <p>In an organization, you can click <strong>Share project</strong> next to its name, then add colleagues by name or email. Two access levels:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Role</th><th>What the person can do</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Can view</td><td>Read the content, knowledge and instructions, and chat in the project, without changing anything.</td></tr>
+      <tr><td class="k">Can edit</td><td>Change the instructions and knowledge, and manage members.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Shared projects appear in the "Organization" and "Shared with you" tabs. The admin can also turn sharing off completely.</p>
+
+  <h2>New: the new version of Projects (beta)</h2>
+  <p>Anthropic is gradually rolling out a very different version of Projects. Instead of a list of conversations, <strong>a project becomes one big conversation</strong>. You say what you need as you go, and Claude splits the work into several tasks that move forward in parallel in the cloud.</p>
+  <ul>
+    <li>Claude tells you what is done and what is waiting for your answer.</li>
+    <li>Tasks keep going even if you close your computer.</li>
+    <li>Each task starts with the project instructions; the ones running in the cloud also have access to its files, code repositories and memory.</li>
+  </ul>
+  <p><strong>Who has it?</strong> Pro, Max and Ultra subscribers, in stages (there is a waitlist). On Team and Enterprise, the admin decides, and a "Project coordinator" toggle appears when creating the project. Some older Pro, Max and Ultra projects are migrated automatically, with their instructions, files and history.</p>
+  <div class="note">⚠️ Two limits to know: several tasks at once use up your usage quota faster, and these new projects can't be shared yet.</div>
+
+  <h2>My project ideas to get started</h2>
+  <ul>
+    <li><strong>Job search</strong>: your resume as knowledge, and Claude adapts your cover letter to each offer.</li>
+    <li><strong>Studies</strong>: your class notes, and Claude makes quizzes and summaries for you.</li>
+    <li><strong>Small business</strong>: your products and your FAQ, and Claude answers your customers in your style.</li>
+    <li><strong>Content creation</strong>: your style guide, and Claude writes your captions and scripts.</li>
+    <li><strong>Home</strong>: your warranties and user manuals, and you find any info with one question.</li>
+  </ul>
+  <p>The right habit: <strong>one topic = one project</strong>. The clearer the folder, the more precise the answers.</p>
+
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Are Claude Projects free?</h3>
+    <p>Yes. Everyone has access, including with a free account, which can create up to 5 projects. RAG mode, which lets you add many more documents, is for paid plans.</p>
+    <h3>Does Claude read my project's name and description?</h3>
+    <p>No. They are only there to help you find your way. To guide Claude, use the project instructions.</p>
+    <h3>Do conversations in the same project talk to each other?</h3>
+    <p>Not directly. Information is shared across all conversations only if it is in the project knowledge. Project memory can also keep some details if it is turned on.</p>
+    <h3>Can I share a project with a friend?</h3>
+    <p>Sharing only exists on Team and Enterprise plans, between members of the same organization. It is not available for projects in the new beta version.</p>
+  </section>
+  <p class="meta">Sources: official Claude help center (Anthropic): <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">What are projects?</a> ·
+    <a href="https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects" target="_blank" rel="noopener">How can I create and manage projects?</a> ·
+    <a href="https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects" target="_blank" rel="noopener">RAG for projects</a>.
+    Information checked on December 3, 2026.</p>
+<div class="freebie">
+  <img src="../../assets/mia.svg" alt="" width="600" height="660">
+  <div><p class="k">Free guide · PDF</p><h3>The Top 25 free AI tools</h3>
+  <p>Assistants, images, video, music, voice, transcription: the 25 best AI tools you can use without paying, and what is really free. The guide is in French for now.</p>
+  <a class="btn-dl" href="../../ressources/top-25-ia-gratuites.pdf" download>Download the free PDF</a></div>
+</div>
+<section class="share" aria-label="Share this article">
+    <h2>Share this article</h2>
+    <div class="share-row">
+      <button type="button" class="native" hidden>Share</button>
+      <a data-net="wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-net="fb" target="_blank" rel="noopener">Facebook</a>
+      <a data-net="x" target="_blank" rel="noopener">X</a>
+      <a data-net="li" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-net="mail">Email</a>
+      <button type="button" class="copy">Copy link</button>
+    </div>
+    <p class="share-ok" aria-live="polite"></p>
+  </section>
+</article></main>
+
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Footer"><a href="../articles.html">Articles</a><a href="../links.html">Links</a><a href="../about.html">Who is Mia?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+<script src="../../assets/share.js"></script>
+</body>
+</html>

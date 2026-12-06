@@ -290,3 +290,4 @@ html[data-mode=light] .from-video{background:#EEF6FF}
 .art ul.checklist{list-style:none;padding-left:0}
 .art ul.checklist li{position:relative;padding-left:32px}
 .art ul.checklist li::before{content:"";position:absolute;left:0;top:.25em;width:18px;height:18px;border:2px solid var(--sky);border-radius:5px}
+.lang-btn{text-decoration:none;font-weight:700;font-size:14px;margin-right:6px}

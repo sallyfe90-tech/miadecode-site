@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local AI | MiaDecode</title>
+<meta name="description" content="5 free AI models that run on your computer without internet: Qwen 3.8, Gemma 4 26B, Gemma 4 12B, Qwen 3.5 and Gemma 4 E4B. Which one to choose based on your graphics card, and how to install it with LM Studio.">
+<link rel="canonical" href="https://miadecode.pages.dev/en/articles/free-ai-on-your-computer">
+<link rel="alternate" hreflang="fr" href="https://miadecode.pages.dev/articles/ia-gratuites-sur-ton-ordi">
+<link rel="alternate" hreflang="en" href="https://miadecode.pages.dev/en/articles/free-ai-on-your-computer">
+<link rel="alternate" hreflang="x-default" href="https://miadecode.pages.dev/articles/ia-gratuites-sur-ton-ordi">
+<meta property="og:title" content="5 free AI models that run on your computer">
+<meta property="og:description" content="Which local AI to choose based on your graphics card memory, and how to install it.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://miadecode.pages.dev/en/articles/free-ai-on-your-computer">
+<meta property="og:site_name" content="MiaDecode">
+<meta property="og:image" content="https://miadecode.pages.dev/assets/og/en/free-ai-on-your-computer.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mia, the MiaDecode robot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://miadecode.pages.dev/assets/og/en/free-ai-on-your-computer.jpg">
+<link rel="icon" href="../../assets/mia.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Article","headline":"5 free AI models that run on your computer","inLanguage":"en","datePublished":"2026-11-28","dateModified":"2026-12-05","author":{"@type":"Organization","name":"MiaDecode"},"publisher":{"@type":"Organization","name":"MiaDecode"},"mainEntityOfPage":"https://miadecode.pages.dev/en/articles/free-ai-on-your-computer"},
+ {"@type":"HowTo","name":"Install a free AI on your computer","step":[
+  {"@type":"HowToStep","name":"Check your graphics card memory","text":"On Windows, press Ctrl + Shift + Esc, open Performance then GPU and read the dedicated GPU memory. On Mac, open the Apple menu then About This Mac and read the memory."},
+  {"@type":"HowToStep","name":"Install LM Studio","text":"Download LM Studio, for free, from lmstudio.ai."},
+  {"@type":"HowToStep","name":"Download the model","text":"In LM Studio, search for the model that fits your memory and check for the green Full GPU Offload Possible badge before downloading."}
+ ]},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Which local AI should I choose with an 8 GB graphics card?","acceptedAnswer":{"@type":"Answer","text":"Qwen 3.5 9B. Its compressed version takes about 6.6 GB, which leaves some room on an 8 GB card."}},
+  {"@type":"Question","name":"Can I run an AI without a graphics card?","acceptedAnswer":{"@type":"Answer","text":"Yes, with Gemma 4 E4B, but it's slow: you need about 12 GB of RAM, and expect a few words per second."}},
+  {"@type":"Question","name":"Is LM Studio free?","acceptedAnswer":{"@type":"Answer","text":"Yes, for both personal and work use."}}
+ ]}
+]}
+</script>
+<script>try{var m=localStorage.getItem("mode");}catch(e){}document.documentElement.dataset.mode=m||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../../assets/mia.svg" alt="" width="600" height="660"><span>Mia<b>Decode</b></span></a>
+  <nav class="nav" aria-label="Main menu">
+    <a href="../index.html">Home</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../links.html">Links</a>
+    <a href="../about.html">Who is Mia?</a>
+    <a href="../../articles/ia-gratuites-sur-ton-ordi.html" hreflang="fr" lang="fr">FR</a>
+  </nav>
+  <button class="mode-btn" id="modeBtn" type="button" aria-label="Switch between light and dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+
+<main class="band"><article class="art">
+  <div class="crumbs"><a href="../index.html">Home</a> › <a href="../articles.html">Articles</a></div>
+  <h1>5 free AI models that run on your computer</h1>
+  <p class="meta">Published on November 28, 2026 · Reading time: 4 min</p>
+
+  <div class="from-video">
+    <span class="ic">🤖</span>
+    <p><b>Coming from the giant robots video?</b> Here is Mia's AI: a free AI that runs on your computer, even without internet. It's called Gemma 4 E4B and you install it with LM Studio (step 3).</p>
+  </div>
+
+  <div class="answer">
+    <p><strong>In short:</strong> it all depends on your graphics card memory. <strong>24 GB</strong>: Qwen 3.8 27B. <strong>16 GB</strong>: Gemma 4 26B. <strong>12 GB</strong>: Gemma 4 12B. <strong>8 GB</strong>: Qwen 3.5 9B. <strong>No graphics card</strong>: Gemma 4 E4B, slower. You install them all for free with LM Studio, and they work without internet.</p>
+  </div>
+
+  <h2>Step 1: find your graphics card memory</h2>
+  <ul>
+    <li><strong>On Windows</strong>: press Ctrl + Shift + Esc, open the Performance tab, then GPU. Read the "Dedicated GPU memory" line.</li>
+    <li><strong>On Mac</strong>: open the Apple menu, then "About This Mac". On recent Macs, memory is shared between the processor and the graphics: that's the number that counts.</li>
+  </ul>
+
+  <h2>Step 2: choose your AI</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Memory</th><th>Recommended AI</th><th>Good to know</th></tr></thead>
+    <tbody>
+      <tr><td class="k">24 GB +</td><td>Qwen 3.8 · 27B</td><td>The most powerful of the five. Its standard compressed version weighs almost 18 GB.</td></tr>
+      <tr><td class="k">16 GB</td><td>Gemma 4 · 26B</td><td>Fast, because only about 4 billion parameters work on each word. Tight on 16 GB: LM Studio moves the extra to your computer's memory, which slows it down a little.</td></tr>
+      <tr><td class="k">12 GB</td><td>Gemma 4 · 12B</td><td>Comfortable. It understands text, images and sound, and its results are close to the 26B on several tests.</td></tr>
+      <tr><td class="k">8 GB</td><td>Qwen 3.5 · 9B</td><td>About 6.6 GB: the default choice for 8 GB cards.</td></tr>
+      <tr><td class="k">No GPU</td><td>Gemma 4 · E4B</td><td>Runs on the processor. You need about 12 GB of RAM, and it's slow (a few words per second).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Step 3: install it with LM Studio</h2>
+  <ol>
+    <li>Download LM Studio from <a href="https://lmstudio.ai/">lmstudio.ai</a>. It's free, including for work.</li>
+    <li>In the search tab, type the model's name (for example "Gemma 4 12B").</li>
+    <li>Before downloading, look at the badge: a green <strong>"Full GPU Offload Possible"</strong> means the model fits entirely on your graphics card.</li>
+    <li>Download, load the model, and chat with it, even offline.</li>
+  </ol>
+
+  <h2>What LM Studio users say</h2>
+  <div class="avis">
+    <div class="avis-grid">
+      <div class="pro"><p class="t">Strengths</p><ul><li>Simple interface: no commands to type.</li><li>The model catalog tells you whether a model fits your computer.</li><li>Free for models that run on your machine.</li></ul></div>
+      <div class="con"><p class="t">Weaknesses</p><ul><li>The software isn't open source.</li><li>Terms like "quantization" (Q4, Q8) take some getting used to.</li><li>Large models need a lot of memory.</li></ul></div>
+    </div>
+    <p class="avis-links"><a href="https://www.producthunt.com/products/lm-studio-2/reviews" target="_blank" rel="noopener nofollow">Reviews on Product Hunt ↗</a><a href="https://www.reddit.com/search/?q=LM+Studio+local+LLM" target="_blank" rel="noopener nofollow">Discussions on Reddit ↗</a></p>
+  </div>
+
+  <h2>Limits to know</h2>
+  <ul>
+    <li>On PC, LM Studio requires a processor that supports AVX2: very old PCs won't work.</li>
+    <li>LM Studio recommends 16 GB of RAM. With 8 GB, only very small models run.</li>
+    <li>Each model takes several gigabytes on disk (5 to 18 GB for these five).</li>
+    <li>A local AI is less powerful than the big online assistants, but it's free and your data stays with you.</li>
+  </ul>
+
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Which local AI should I choose with an 8 GB graphics card?</h3>
+    <p>Qwen 3.5 9B. Its compressed version takes about 6.6 GB, which leaves some room.</p>
+    <h3>Can I run an AI without a graphics card?</h3>
+    <p>Yes, with Gemma 4 E4B, but it's slow. Plan for about 12 GB of RAM.</p>
+    <h3>Do I need internet to use it?</h3>
+    <p>Only to download LM Studio and the model. After that, everything works offline.</p>
+  </section>
+<div class="freebie">
+  <img src="../../assets/mia.svg" alt="" width="600" height="660">
+  <div><p class="k">Free guide · PDF</p><h3>The Top 25 free AI tools</h3>
+  <p>Assistants, images, video, music, voice, transcription: the 25 best AI tools you can use without paying, and what is really free. The guide is in French for now.</p>
+  <a class="btn-dl" href="../../ressources/top-25-ia-gratuites.pdf" download>Download the free PDF</a></div>
+</div>
+<section class="share" aria-label="Share this article">
+    <h2>Share this article</h2>
+    <div class="share-row">
+      <button type="button" class="native" hidden>Share</button>
+      <a data-net="wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-net="fb" target="_blank" rel="noopener">Facebook</a>
+      <a data-net="x" target="_blank" rel="noopener">X</a>
+      <a data-net="li" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-net="mail">Email</a>
+      <button type="button" class="copy">Copy link</button>
+    </div>
+    <p class="share-ok" aria-live="polite"></p>
+  </section>
+</article></main>
+
+<footer class="band foot"><div class="wrap">
+  <nav aria-label="Footer"><a href="../articles.html">Articles</a><a href="../links.html">Links</a><a href="../about.html">Who is Mia?</a><a href="https://www.tiktok.com/@miadecode">TikTok</a><a href="https://www.instagram.com/miadecode">Instagram</a><a href="https://www.youtube.com/@miadecode">YouTube</a></nav>
+</div></footer>
+<script>{const b=document.getElementById("modeBtn");if(b)b.addEventListener("click",()=>{const r=document.documentElement;const n=r.dataset.mode==="light"?"dark":"light";r.dataset.mode=n;try{localStorage.setItem("mode",n)}catch(e){}});}</script>
+<script src="../../assets/share.js"></script>
+</body>
+</html>
